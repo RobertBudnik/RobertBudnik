@@ -1,34 +1,53 @@
-<p><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img alt="robert@budnik — ssh — 10.0.0.1 · online. ❯ whoami: Robert Budnik. Uczę się sieci i systemów. Lokalizacja: Poznań, PL · Studia: Informatyka · CDV · Kierunek: Cybersecurity · Status: Szukam stażu" src="assets/hero-light.svg" width="100%">
-</picture></p>
+<p align="center"><img alt="Robert Budnik. Tworzę RootLab i uczę się pentestów" src="assets/banner.svg" width="100%"></p>
 
-<p><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tracks-dark.svg">
-  <img alt="Linux: terminal, uprawnienia, procesy i usługi." src="assets/tracks-light.svg" width="100%">
-</picture></p>
+<p align="center">
+  <b>Cyberbezpieczeństwo · Pentesty · Linux</b><br>
+  Studiuję informatykę na CDV w Poznaniu, kierunek Cybersecurity.<br>
+  <b>Szukam stażu.</b>
+</p>
 
-<p><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg">
-  <img alt="Narzędzia: Bash, Linux, Git, VS Code" src="assets/tools-light.svg" width="100%">
-</picture></p>
+<p align="center">
+  <a href="https://www.youtube.com/@etycznyhacker.sh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-youtube-dark.svg"><img alt="YouTube" src="assets/btn-youtube-light.svg" height="40"></picture></a>
+  <a href="https://www.instagram.com/etycznyhacker.sh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-instagram-dark.svg"><img alt="Instagram" src="assets/btn-instagram-light.svg" height="40"></picture></a>
+  <a href="https://www.tiktok.com/@etycznyhacker.sh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-tiktok-dark.svg"><img alt="TikTok" src="assets/btn-tiktok-light.svg" height="40"></picture></a>
+  <a href="https://www.linkedin.com/in/robertbudnik"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img alt="LinkedIn" src="assets/btn-linkedin-light.svg" height="40"></picture></a>
+  <a href="https://tryhackme.com/p/robertbudnik30"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-tryhackme-dark.svg"><img alt="TryHackMe" src="assets/btn-tryhackme-light.svg" height="40"></picture></a>
+</p>
 
-<!-- PROJECTS:START -->
-<p><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg">
-  <img alt="Projekty: e-commerce-web: Szablon-strony; RootLab: ; zajecia-cms-zdjecia-strony: zajecia cms zdjecia strony; Dokumentacja_mojego_domowego_laboratorium: Repozytorium w którym bede dokumentował rozwój mojego Home lab-a ; Cisco_Packet_Tracer-: REPOZYTORIUM Z PRACAMI W CISCO " src="assets/projects-light.svg" width="100%">
-</picture></p>
+## 🚀 Projekty
 
-[e-commerce-web](https://github.com/RobertBudnik/e-commerce-web) · [RootLab](https://github.com/RobertBudnik/RootLab) · [zajecia-cms-zdjecia-strony](https://github.com/RobertBudnik/zajecia-cms-zdjecia-strony) · [Dokumentacja_mojego_domowego_laboratorium](https://github.com/RobertBudnik/Dokumentacja_mojego_domowego_laboratorium) · [Cisco_Packet_Tracer-](https://github.com/RobertBudnik/Cisco_Packet_Tracer-)
-<!-- PROJECTS:END -->
+### [RootLab](https://github.com/RobertBudnik/RootLab)
 
+Aplikacja na Maca do nauki pentestów i pracy w SOC od zera. Czytasz krótką lekcję, a zadania rozwiązujesz na prawdziwych maszynach wirtualnych, które aplikacja uruchamia na Twoim komputerze.
 
-<p><a href="mailto:robertbudnik30@gmail.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/contact-dark.svg">
-    <img alt="❯ ping robert – robertbudnik30@gmail.com – 64 bytes from robert: icmp_seq=1 ttl=64 · szukam stażu w cyberbezpieczeństwie i sieciach" src="assets/contact-light.svg" width="100%">
-  </picture>
-</a></p>
+**[⬇ Pobierz najnowszą wersję](https://github.com/RobertBudnik/RootLab/releases/latest)** (Mac z Apple Silicon, macOS 13.5 lub nowszy)
 
+### Jarvis
 
-<p align="center"><sub><code>Connection to budnik closed.</code></sub></p>
+Mój osobisty asystent AI. Projekt prywatny.
+
+## 🛡️ Czym się zajmuję
+
+- **Pentesty:** Nmap, Wireshark, Metasploit. Ćwiczę na [TryHackMe](https://tryhackme.com/p/robertbudnik30).
+- **Linux:** Kali i Ubuntu.
+- **Python:** uczę się, piszę skrypty i automatyzacje.
+
+## 🎬 etycznyhacker.sh
+
+Mój kanał na [YouTubie](https://www.youtube.com/@etycznyhacker.sh), [Instagramie](https://www.instagram.com/etycznyhacker.sh) i [TikToku](https://www.tiktok.com/@etycznyhacker.sh):
+
+- podstawy cyberbezpieczeństwa
+- Linux i terminal
+- pentesty i TryHackMe
+- wkrótce: budowa własnego Flippera Zero (DIY)
+
+## 📈 Aktywność na GitHubie
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+  <img alt="Kontrybucje na GitHubie z ostatnich 365 dni: suma, rekordowy dzień, aktywne dni i wykres dzienny" src="assets/activity-light.svg" width="100%">
+</picture>
+
+## 📫 Kontakt
+
+[robertbudnik30@gmail.com](mailto:robertbudnik30@gmail.com) · [LinkedIn](https://www.linkedin.com/in/robertbudnik)

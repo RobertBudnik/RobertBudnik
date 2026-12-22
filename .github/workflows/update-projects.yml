@@ -1,4 +1,4 @@
-name: Update projects in README
+name: Update profile graphics
 
 on:
   schedule:
@@ -9,7 +9,7 @@ on:
     paths:
       - scripts/**
       - assets/fonts/**
-      - data/**
+      - assets/icons/**
       - .github/workflows/update-projects.yml
 
 permissions:
@@ -24,15 +24,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
-      - name: Update projects section
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GH_USERNAME: ${{ github.repository_owner }}
-        run: |
-          set -euo pipefail
-          echo "Uruchamiam synchronizację sekcji projektów..."
-          python scripts/update_projects.py
 
       - name: Generate SVG graphics
         env:
@@ -56,9 +47,9 @@ jobs:
             exit 1
           fi
 
-          disallowed="$(git status --porcelain | awk '{print $2}' | grep -vE '^(README\.md|assets/.*|data/.*)$' || true)"
+          disallowed="$(git status --porcelain | awk '{print $2}' | grep -vE '^assets/.*$' || true)"
           if [ -n "$disallowed" ]; then
-            echo "Wykryto nieoczekiwane pliki poza README/assets/data:"
+            echo "Wykryto nieoczekiwane pliki poza assets:"
             echo "$disallowed"
             exit 1
           fi
@@ -66,19 +57,19 @@ jobs:
       - name: Commit changes
         run: |
           set -euo pipefail
-          if [ -z "$(git status --porcelain README.md assets data)" ]; then
-            echo "Brak zmian w README/assets/data."
+          if [ -z "$(git status --porcelain assets)" ]; then
+            echo "Brak zmian w assets."
             exit 0
           fi
 
           git config user.name "RobertBudnik"
           git config user.email "274496733+RobertBudnik@users.noreply.github.com"
-          git add README.md assets data
+          git add assets
 
           if git diff --cached --quiet; then
             echo "Po dodaniu brak zmian do commitu."
             exit 0
           fi
 
-          git commit -m "chore: update projects, certs and activity"
+          git commit -m "chore: update activity graph"
           git push
