@@ -29,7 +29,7 @@ Mój osobisty asystent AI. Projekt prywatny.
 ## Czym się zajmuję
 
 - **Pentesty:** Nmap, Wireshark, Metasploit. Ćwiczę na [TryHackMe](https://tryhackme.com/p/robertbudnik30).
-- **Linux:** Kali i Ubuntu.
+- **Linux:** Kali i Ubuntu. Jestem w trakcie kursu Red Hat.
 - **Python:** uczę się, piszę skrypty i automatyzacje.
 
 ## etycznyhacker.sh
