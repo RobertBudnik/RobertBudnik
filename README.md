@@ -7,10 +7,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/@etycznyhacker.sh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-youtube-dark.svg"><img alt="YouTube" src="assets/btn-youtube-light.svg" height="40"></picture></a>
-  <a href="https://www.instagram.com/etycznyhacker.sh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-instagram-dark.svg"><img alt="Instagram" src="assets/btn-instagram-light.svg" height="40"></picture></a>
-  <a href="https://www.tiktok.com/@etycznyhacker.sh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-tiktok-dark.svg"><img alt="TikTok" src="assets/btn-tiktok-light.svg" height="40"></picture></a>
-  <a href="https://www.linkedin.com/in/robertbudnik"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img alt="LinkedIn" src="assets/btn-linkedin-light.svg" height="40"></picture></a>
+  <a href="https://www.youtube.com/@etycznyhaker"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-youtube-dark.svg"><img alt="YouTube" src="assets/btn-youtube-light.svg" height="40"></picture></a>
+  <a href="https://www.instagram.com/etycznyhaker.sh?gwpx=NXhlbGkzMWwxdjE2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-instagram-dark.svg"><img alt="Instagram" src="assets/btn-instagram-light.svg" height="40"></picture></a>
+  <a href="https://www.tiktok.com/@etycznyhaker.sh?is_from_webapp=1&sender_device=pc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-tiktok-dark.svg"><img alt="TikTok" src="assets/btn-tiktok-light.svg" height="40"></picture></a>
+  <a href="https://www.linkedin.com/in/robert-budnik-7091923bb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img alt="LinkedIn" src="assets/btn-linkedin-light.svg" height="40"></picture></a>
   <a href="https://tryhackme.com/p/robertbudnik30"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-tryhackme-dark.svg"><img alt="TryHackMe" src="assets/btn-tryhackme-light.svg" height="40"></picture></a>
 </p>
 
@@ -54,11 +54,11 @@
 
 ## Mój kanał
 
-<p><a href="https://www.youtube.com/@etycznyhacker.sh"><img alt="etycznyhacker.sh: cyberbezpieczeństwo po polsku" src="assets/cover-etycznyhacker.svg" width="100%"></a></p>
+<p><a href="https://www.youtube.com/@etycznyhaker"><img alt="etycznyhacker.sh: cyberbezpieczeństwo po polsku" src="assets/cover-etycznyhacker.svg" width="100%"></a></p>
 
 Podstawy cyberbezpieczeństwa, Linux i terminal, pentesty i TryHackMe. Wkrótce zbuduję własnego Flippera Zero (DIY).
 
-Oglądaj na [YouTubie](https://www.youtube.com/@etycznyhacker.sh), [Instagramie](https://www.instagram.com/etycznyhacker.sh) i [TikToku](https://www.tiktok.com/@etycznyhacker.sh).
+Oglądaj na [YouTubie](https://www.youtube.com/@etycznyhaker), [Instagramie](https://www.instagram.com/etycznyhaker.sh?gwpx=NXhlbGkzMWwxdjE2) i [TikToku](https://www.tiktok.com/@etycznyhaker.sh?is_from_webapp=1&sender_device=pc).
 
 ## Aktywność na GitHubie
 
@@ -73,5 +73,5 @@ Szukasz stażysty albo chcesz pogadać o cyberbezpieczeństwie? Pisz: [robertbud
 
 <p>
   <a href="mailto:robertbudnik30@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img alt="Napisz do mnie: robertbudnik30@gmail.com" src="assets/btn-email-light.svg" height="40"></picture></a>
-  <a href="https://www.linkedin.com/in/robertbudnik"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img alt="LinkedIn" src="assets/btn-linkedin-light.svg" height="40"></picture></a>
+  <a href="https://www.linkedin.com/in/robert-budnik-7091923bb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img alt="LinkedIn" src="assets/btn-linkedin-light.svg" height="40"></picture></a>
 </p>
