@@ -14,25 +14,25 @@
   <a href="https://tryhackme.com/p/robertbudnik30"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-tryhackme-dark.svg"><img alt="TryHackMe" src="assets/btn-tryhackme-light.svg" height="40"></picture></a>
 </p>
 
-## 🚀 Projekty
+## Projekty
 
 ### [RootLab](https://github.com/RobertBudnik/RootLab)
 
 Aplikacja na Maca do nauki pentestów i pracy w SOC od zera. Czytasz krótką lekcję, a zadania rozwiązujesz na prawdziwych maszynach wirtualnych, które aplikacja uruchamia na Twoim komputerze.
 
-**[⬇ Pobierz najnowszą wersję](https://github.com/RobertBudnik/RootLab/releases/latest)** (Mac z Apple Silicon, macOS 13.5 lub nowszy)
+**[Pobierz najnowszą wersję](https://github.com/RobertBudnik/RootLab/releases/latest)** (Mac z Apple Silicon, macOS 13.5 lub nowszy)
 
 ### Jarvis
 
 Mój osobisty asystent AI. Projekt prywatny.
 
-## 🛡️ Czym się zajmuję
+## Czym się zajmuję
 
 - **Pentesty:** Nmap, Wireshark, Metasploit. Ćwiczę na [TryHackMe](https://tryhackme.com/p/robertbudnik30).
 - **Linux:** Kali i Ubuntu.
 - **Python:** uczę się, piszę skrypty i automatyzacje.
 
-## 🎬 etycznyhacker.sh
+## etycznyhacker.sh
 
 Mój kanał na [YouTubie](https://www.youtube.com/@etycznyhacker.sh), [Instagramie](https://www.instagram.com/etycznyhacker.sh) i [TikToku](https://www.tiktok.com/@etycznyhacker.sh):
 
@@ -41,13 +41,13 @@ Mój kanał na [YouTubie](https://www.youtube.com/@etycznyhacker.sh), [Instagram
 - pentesty i TryHackMe
 - wkrótce: budowa własnego Flippera Zero (DIY)
 
-## 📈 Aktywność na GitHubie
+## Aktywność na GitHubie
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
   <img alt="Kontrybucje na GitHubie z ostatnich 365 dni: suma, rekordowy dzień, aktywne dni i wykres dzienny" src="assets/activity-light.svg" width="100%">
 </picture>
 
-## 📫 Kontakt
+## Kontakt
 
 [robertbudnik30@gmail.com](mailto:robertbudnik30@gmail.com) · [LinkedIn](https://www.linkedin.com/in/robertbudnik)
