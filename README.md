@@ -16,12 +16,12 @@
 
 ## Projekty
 
-<p><a href="https://github.com/RobertBudnik/RootLab"><img alt="RootLab: pentesty i SOC na Twoim Macu" src="assets/cover-rootlab.svg" width="100%"></a></p>
+<p><a href="https://github.com/RobertBudnik/Root_Lab"><img alt="RootLab: pentesty i SOC na Twoim Macu" src="assets/cover-rootlab.svg" width="100%"></a></p>
 
-**[RootLab](https://github.com/RobertBudnik/RootLab)** to aplikacja na Maca do nauki pentestów i pracy w SOC od zera. Czytasz krótką lekcję, a zadania rozwiązujesz na prawdziwych maszynach wirtualnych, które aplikacja uruchamia na Twoim komputerze.
+**[RootLab](https://github.com/RobertBudnik/Root_Lab)** to aplikacja na Maca do nauki pentestów i pracy w SOC od zera. Czytasz krótką lekcję, a zadania rozwiązujesz na prawdziwych maszynach wirtualnych, które aplikacja uruchamia na Twoim komputerze.
 
 <p>
-  <a href="https://github.com/RobertBudnik/RootLab/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-download-dark.svg"><img alt="Pobierz RootLab" src="assets/btn-download-light.svg" height="44"></picture></a>
+  <a href="https://github.com/RobertBudnik/Root_Lab/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-download-dark.svg"><img alt="Pobierz RootLab" src="assets/btn-download-light.svg" height="44"></picture></a>
 </p>
 
 <sub>Mac z Apple Silicon, macOS 13.5 lub nowszy</sub>
